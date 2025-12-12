@@ -1,0 +1,73 @@
+/* globals.css */
+
+/* Import Tailwind base styles, components, and utilities */
+@import "tailwindcss";
+
+/* Custom global styles */
+body {
+  background-color: #f9fafb; /* gray-50 equivalent */
+  color: #111827; /* gray-900 equivalent */
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #2563eb; /* blue-600 equivalent */
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1e40af; /* blue-800 equivalent */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* Add animations and transitions */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Button hover effects */
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Spinner animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Add any additional custom classes below */
